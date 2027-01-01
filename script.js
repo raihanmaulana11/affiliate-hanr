@@ -1,6 +1,6 @@
 // Ubah daftar produk di bawah dengan produk dan tautan affiliate milikmu.
 const products = [
- {name:"Tas Ransel Outdoor",category:"Outdoor",platform:"shopee",price:89000,old:149000,badge:"Produk Pilihan",desc:"Tas untuk perjalanan dan aktivitas luar ruang.",image:"EIGER COMPACT 1.0 DAYPACK.jpg",link:"https://s.shopee.co.id/AKdNbaqbPw"},
+ {name:"Tas Ransel Outdoor",category:"Outdoor",platform:"shopee",price:476256,old:57900,badge:"Produk Pilihan",desc:"Tas untuk perjalanan dan aktivitas luar ruang.",image:"EIGER COMPACT 1.0 DAYPACK.jpg",link:"https://s.shopee.co.id/AKdNbaqbPw"},
  {name:"Earphone Wireless",category:"Elektronik",platform:"tiktok",price:79000,old:129000,badge:"Rekomendasi",desc:"Teman mendengarkan audio sehari-hari.",image:"https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85",link:"https://www.tiktok.com/shop"},
  {name:"Smartwatch Minimalis",category:"Aksesoris",platform:"shopee",price:149000,old:199000,badge:"Pilihan Raihan",desc:"Desain simpel untuk menemani aktivitas.",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",link:"https://shopee.co.id/"},
  {name:"Lampu Camping",category:"Outdoor",platform:"tiktok",price:49000,old:79000,badge:"Menarik",desc:"Perlengkapan praktis untuk kegiatan camping.",image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85",link:"https://www.tiktok.com/shop"},
