@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Temukan rekomendasi produk pilihan dari Shopee dan TikTok Shop di Raihan Store.">
+  <title>Raihan Store — Affiliate Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header" id="top">
+  <a class="brand" href="#top"><span class="logo">R</span><span><b>Raihan Store</b><small>Affiliate Hub</small></span></a>
+  <nav id="nav"><a href="#top">Beranda</a><a href="#kategori">Kategori</a><a href="#produk">Produk</a><a href="#tentang">Tentang</a></nav>
+  <a class="header-button" href="#produk">Jelajahi Produk <span>↗</span></a>
+  <button class="menu" id="menu" aria-label="Buka navigasi">☰</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <span class="eyebrow">RAIHAN STORE · AFFILIATE HUB</span>
+      <h1>Temukan Produk<br><em>Favoritmu.</em></h1>
+      <p>Rekomendasi pilihan untuk menemani aktivitasmu. Temukan barang menarik dari Shopee dan TikTok Shop dalam satu tempat.</p>
+      <a class="primary" href="#produk">Jelajahi Sekarang <span>→</span></a>
+    </div>
+    <div class="hero-caption"><span>✦</span><div><b>Find your favorites</b><small>Simple picks, all in one place.</small></div></div>
+  </section>
+
+  <section class="category-section wrap" id="kategori">
+    <div class="section-top"><div><span class="eyebrow">JELAJAHI PILIHAN</span><h2>Kategori Produk</h2></div><p>Pilih kategori yang kamu cari</p></div>
+    <div class="categories">
+      <button class="category active" data-category="Semua"><span>✦</span> Semua</button>
+      <button class="category" data-category="Outdoor"><span>♧</span> Outdoor</button>
+      <button class="category" data-category="Elektronik"><span>▣</span> Elektronik</button>
+      <button class="category" data-category="Aksesoris"><span>◉</span> Aksesoris</button>
+      <button class="category" data-category="Fashion"><span>◇</span> Fashion</button>
+      <button class="category" data-category="Rumah & Dapur"><span>⌂</span> Rumah & Dapur</button>
+    </div>
+  </section>
+
+  <section class="products wrap" id="produk">
+    <div class="section-top product-heading">
+      <div><span class="eyebrow">PILIHAN RAIHAN</span><h2>Rekomendasi Produk</h2><p id="count">Menampilkan semua produk</p></div>
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Cari produk..."></label>
+    </div>
+    <div class="filter-row">
+      <div class="filters">
+        <button class="filter active" data-platform="all">Semua</button>
+        <button class="filter" data-platform="shopee">Shopee</button>
+        <button class="filter" data-platform="tiktok">TikTok Shop</button>
+      </div>
+      <select id="sort" aria-label="Urutkan produk"><option value="default">Rekomendasi</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option><option value="az">Nama A–Z</option></select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>Produk tidak ditemukan. Coba kata kunci lain.</div>
+  </section>
+
+  <section class="about wrap" id="tentang">
+    <div class="about-icon">R</div><div><span class="eyebrow">TENTANG RAIHAN STORE</span><h2>Belanja jadi lebih mudah.</h2><p>Semua rekomendasi produk dikumpulkan dalam satu halaman agar kamu lebih mudah menemukan barang yang dibutuhkan. Harga dan ketersediaan mengikuti informasi di marketplace.</p></div>
+  </section>
+</main>
+<footer><a class="brand" href="#top"><span class="logo">R</span><span><b>Raihan Store</b><small>Affiliate Hub</small></span></a><p>Terima kasih sudah berkunjung. <span>♥</span></p><a href="#top">Kembali ke atas ↑</a></footer>
+<div class="disclosure">Sebagian tautan di halaman ini merupakan tautan affiliate. Saya mungkin memperoleh komisi dari pembelian melalui tautan tersebut, tanpa biaya tambahan bagi pembeli.</div>
+<script src="script.js"></script>
+</body>
+</html>

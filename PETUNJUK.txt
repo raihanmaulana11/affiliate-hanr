@@ -1,0 +1,10 @@
+RAIHAN STORE - VERSI DESAIN FINAL
+
+1. Buka script.js untuk mengganti data produk.
+2. Ubah name, category, platform, price, old, badge, desc, image, dan link.
+3. Platform harus "shopee" atau "tiktok".
+4. Ganti link contoh https://shopee.co.id/ dan https://www.tiktok.com/shop dengan link affiliate ASLI milikmu.
+5. Simpan ketiga file di root repository GitHub Pages.
+6. Aktifkan GitHub Pages melalui Settings > Pages > Deploy from a branch > main > /(root).
+
+Harga dan foto saat ini hanya contoh. Pastikan mengganti data dengan informasi produk yang benar sebelum website dipublikasikan.
